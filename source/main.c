@@ -101,7 +101,7 @@ static void drawBox(float cx, float cy, float cz, float s, float c,
         }
     }
     glEnd();
-    glPopMatrix();
+    glPopMatrix(1);(1);(1);();
 }
 
 // Flat square tile on the arena surface (only the top face, to save polygons).
@@ -116,7 +116,7 @@ static void drawTile(float cx, float cz, float h, u8 r, u8 g, u8 b)
     glVertex3f( h, 0.0f,  h);
     glVertex3f(-h, 0.0f,  h);
     glEnd();
-    glPopMatrix();
+    glPopMatrix(1);(1);(1);();
 }
 
 static void drawArena(void)
